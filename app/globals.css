@@ -2,15 +2,42 @@ body {
   box-sizing: border-box;
   min-height: 100vh;
   margin: 0;
-  padding: 1rem;
+  padding: 1.5rem;
   display: grid;
   place-items: center;
-  font: 700 clamp(2rem, 8vw, 5rem)/1.25 system-ui, sans-serif;
+  background: #f5f7fa;
+  color: #182230;
+  font: 1rem/1.6 system-ui, sans-serif;
   text-align: center;
 }
 
-ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+main {
+  max-width: 38rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+p {
+  margin: 0 0 1.5rem;
+}
+
+.total {
+  min-block-size: 4.1rem;
+}
+
+.total strong {
+  display: block;
+  font-size: 2rem;
+  line-height: 1.25;
+}
+
+a {
+  color: #164da3;
+  font-weight: 650;
+  text-underline-offset: 0.2em;
 }
