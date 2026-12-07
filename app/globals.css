@@ -7,7 +7,9 @@ body {
   place-items: center;
   background: #f5f7fa;
   color: #182230;
-  font: 1rem/1.6 system-ui, sans-serif;
+  font:
+    1rem/1.6 system-ui,
+    sans-serif;
   text-align: center;
 }
 

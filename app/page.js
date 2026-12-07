@@ -29,7 +29,9 @@ async function PublishedTotal() {
       {total === null ? (
         "Total de conteúdos temporariamente indisponível."
       ) : (
-        <><strong>{total}</strong> conteúdos publicados no TabNews</>
+        <>
+          <strong>{total}</strong> conteúdos publicados no TabNews
+        </>
       )}
     </p>
   );
@@ -44,7 +46,9 @@ export default function Home() {
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
         com valor concreto.
       </p>
-      <Suspense fallback={<p className="total">Carregando total de conteúdos…</p>}>
+      <Suspense
+        fallback={<p className="total">Carregando total de conteúdos…</p>}
+      >
         <PublishedTotal />
       </Suspense>
       <a href="https://www.tabnews.com.br/">Visitar o TabNews oficial</a>
