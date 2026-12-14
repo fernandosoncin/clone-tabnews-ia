@@ -7,7 +7,15 @@
     "start": "next start",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{js,mjs,cjs,jsx,ts,mts,cts,tsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "!(*.{js,mjs,cjs,jsx,ts,mts,cts,tsx})": "prettier --write --ignore-unknown"
   },
   "dependencies": {
     "next": "16.2.12",
@@ -19,6 +27,8 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.12",
     "eslint-config-prettier": "10.1.9",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "prettier": "3.10.2"
   }
 }
