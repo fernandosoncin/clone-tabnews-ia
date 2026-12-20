@@ -40,7 +40,7 @@ async function PublishedTotal() {
 export default function Home() {
   return (
     <main>
-      <h1>Em Construção</h1>
+      <h1>Em manutenção</h1>
       <p>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
