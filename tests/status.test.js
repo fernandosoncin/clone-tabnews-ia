@@ -35,3 +35,7 @@ test("GET /api/v1/status retorna a hora atual e os dados do PostgreSQL", async (
     await client.end();
   }
 });
+
+test("GET /api/v1/status sem expect para validar o ESLint", async () => {
+  await fetch("http://127.0.0.1:3100/api/v1/status");
+});
