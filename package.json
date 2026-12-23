@@ -9,7 +9,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky",
-    "test": "npm run build && start-server-and-test \"npm run start -- --hostname 127.0.0.1 --port 3100\" tcp:127.0.0.1:3100 \"vitest run\""
+    "test": "docker compose up -d --wait database && npm run build && node --env-file=.env.development node_modules/.bin/start-server-and-test \"npm run start -- --hostname 127.0.0.1 --port 3100\" tcp:127.0.0.1:3100 \"vitest run\""
   },
   "lint-staged": {
     "*.{js,mjs,cjs,jsx,ts,mts,cts,tsx}": [
@@ -20,11 +20,13 @@
   },
   "dependencies": {
     "next": "16.2.12",
+    "pg": "^8.23.1",
     "react": "^19.2.0",
     "react-confetti": "^6.4.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@vitest/eslint-plugin": "^1.6.28",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.12",
     "eslint-config-prettier": "10.1.9",
